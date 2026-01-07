@@ -1,0 +1,15 @@
+Age,Income,Student,Credit_Rating,Buys_Computer
+Young,High,No,Fair,No
+Young,High,No,Excellent,No
+Middle,High,No,Fair,Yes
+Senior,Medium,No,Fair,Yes
+Senior,Low,Yes,Fair,Yes
+Senior,Low,Yes,Excellent,No
+Middle,Low,Yes,Excellent,Yes
+Young,Medium,No,Fair,No
+Young,Low,Yes,Fair,Yes
+Senior,Medium,Yes,Fair,Yes
+Young,Medium,Yes,Excellent,Yes
+Middle,Medium,No,Excellent,Yes
+Middle,High,Yes,Fair,Yes
+Senior,Medium,No,Excellent,No
